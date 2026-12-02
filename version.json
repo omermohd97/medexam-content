@@ -1,7 +1,7 @@
 {
-  "version": "v-20261126180758-fcd730",
-  "builtAt": "2026-11-26T18:07:58.450Z",
-  "manifestSha256": "131be77219ae5c5c092735721cbc9d36e34bb000461edd510aa65308a515f587",
+  "version": "v-20261202033751-67fcf6",
+  "builtAt": "2026-12-02T03:37:51.452Z",
+  "manifestSha256": "7ea67d2e80661e8a1f3f9613589a9f88fe05ad91c39d0383691e5557b87e67d4",
   "accessSha256": "ed64a87f80f21c0ea13991ac2103fa87e95c2c6579d51896e5766e6a26a57bdf",
   "keyId": "adb82a371e2c4bf0",
   "totalQuestions": 595,

@@ -1,7 +1,7 @@
 {
   "format": "medexam-delta-manifest-v1",
-  "version": "v-20261126180758-fcd730",
-  "builtAt": "2026-11-26T18:07:58.450Z",
+  "version": "v-20261202033751-67fcf6",
+  "builtAt": "2026-12-02T03:37:51.452Z",
   "keyId": "adb82a371e2c4bf0",
   "keyRotationEpoch": 0,
   "saltPrefix": "medexam-salt-ca3efd65f69567ea",
@@ -145,10 +145,10 @@
     },
     "9": {
       "bucket": 9,
-      "file": "blobs/bucket-09-302f89bdd4987873.bin",
-      "contentId": "302f89bdd4987873dee90368d97fdfdb8f6525d3e3d11af98a9324a1d929316b",
-      "sha256": "d31bcd97f74e716693bb212f6e4c162e487947fc67ca83a54ed0f0adeb0e2ce1",
-      "size": 10416,
+      "file": "blobs/bucket-09-6c4b782016e6bf51.bin",
+      "contentId": "6c4b782016e6bf51ec308888853dd3967a2ec61938eff236ee6cf7f02ff5d19c",
+      "sha256": "493f86e74a90f9f16243296a143c3a84b9bfcb6579c1703b423c9fcd343fe6b8",
+      "size": 10356,
       "count": 14,
       "imageHashes": [
         "67ee168fde0f88ebb32f2f4acb1fccdcd3094bc1df9bad85dbc92309da5b1775",
@@ -550,10 +550,10 @@
     },
     "39": {
       "bucket": 39,
-      "file": "blobs/bucket-39-4ac021904fd89414.bin",
-      "contentId": "4ac021904fd89414683f011f800a47e955e9a10b9b6b85757192424c455ec475",
-      "sha256": "536555c0286ed1e0d6047d75a36f0955bb6354079ad9d0a292b64e92e03dd2cd",
-      "size": 8495,
+      "file": "blobs/bucket-39-59903ed3f7d1f032.bin",
+      "contentId": "59903ed3f7d1f032943af3712dc4e425182d4d11f1d891ab6cc795b109268f49",
+      "sha256": "f79ef155dee91cdb1b728043edcd5a6371f22b771625bc668c9cdd99f949260f",
+      "size": 8396,
       "count": 9,
       "imageHashes": [
         "2ba90518a2b6fa9c3a59424103e8054aa0c55d86efd8c7552128e076580b95b9",
@@ -772,10 +772,10 @@
     },
     "55": {
       "bucket": 55,
-      "file": "blobs/bucket-55-dd81919473a2df0a.bin",
-      "contentId": "dd81919473a2df0a454a17bf58a398d91f2f57b7f660980499025e7133efb08f",
-      "sha256": "dbf3d364ec5c2d1f394ceff71be60eee4a0ac5c4759996e1eb4c004a1b146d23",
-      "size": 7633,
+      "file": "blobs/bucket-55-e175368b01721a77.bin",
+      "contentId": "e175368b01721a77ed7cc7e51b4edac4bbd87d04d98235e292e04019345edd85",
+      "sha256": "6612b661ebbefc3d5f7233714ecc399fed852e8393beb6c48a7ad489803173dd",
+      "size": 7549,
       "count": 10,
       "imageHashes": [
         "0723386e289c31f95947f68ddcd72b7d820d1a43bdb6fe5b426a628240d004a6",
