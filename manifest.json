@@ -1,7 +1,7 @@
 {
   "format": "medexam-delta-manifest-v1",
-  "version": "v-20261203203225-72d2f3",
-  "builtAt": "2026-12-03T20:32:25.092Z",
+  "version": "v-20261203203837-8797c3",
+  "builtAt": "2026-12-03T20:38:37.144Z",
   "keyId": "adb82a371e2c4bf0",
   "keyRotationEpoch": 0,
   "saltPrefix": "medexam-salt-ca3efd65f69567ea",
@@ -2420,9 +2420,9 @@
     },
     "access": {
       "file": "access.json",
-      "sha256": "ed64a87f80f21c0ea13991ac2103fa87e95c2c6579d51896e5766e6a26a57bdf",
-      "size": 26347,
-      "loginsCount": 24
+      "sha256": "7fd80c76a042353214a773b93254b07891c63161f09bdc6d3a6f0e0de27ac51b",
+      "size": 21099,
+      "loginsCount": 20
     }
   }
 }
