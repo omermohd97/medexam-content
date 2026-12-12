@@ -1,22 +1,21 @@
 {
   "format": "medexam-delta-manifest-v1",
-  "version": "v-20261211120926-b1524d",
-  "builtAt": "2026-12-11T12:09:26.433Z",
+  "version": "v-20261212123409-7bcd0f",
+  "builtAt": "2026-12-12T12:34:09.465Z",
   "keyId": "adb82a371e2c4bf0",
   "keyRotationEpoch": 0,
   "saltPrefix": "medexam-salt-ca3efd65f69567ea",
   "minAppVersion": "1.0.0",
-  "totalQuestions": 982,
+  "totalQuestions": 966,
   "buckets": {
     "0": {
       "bucket": 0,
-      "file": "blobs/bucket-00-a04891150ee77500.bin",
-      "contentId": "a04891150ee775007f9244876f69796d79fca569d21d6458cbf4bf617a6f1161",
-      "sha256": "b9557f926f13e104499a0dd8139471ee366f25dfa7b645690ec64172be2d8f8e",
-      "size": 13190,
-      "count": 20,
+      "file": "blobs/bucket-00-717ac811c11318a3.bin",
+      "contentId": "717ac811c11318a3c08d5c52d62f3cca6cf043cd12030c55aaaca91fee53f966",
+      "sha256": "97079830ba02003f14f85f62334b21525d3377669df4090b2edd61f8fade75c0",
+      "size": 12553,
+      "count": 19,
       "imageHashes": [
-        "01c056e474aacf6f2d11d306c48f8c542e55c93b988db09e427550b75bd1835c",
         "42feea7a09de24cbefb1c7b6678927b3b7d0007f91179d2009dda339caee38e8",
         "467e77f7f6a3dae354f0105dec750e0b501649b6396cd226b67d061d32472697",
         "7b89768871291f93191d48d06aa2dc4c9ea38a6c83c35e9d7a17983f497ec017",
@@ -25,11 +24,11 @@
     },
     "1": {
       "bucket": 1,
-      "file": "blobs/bucket-01-aececb35c5a185b4.bin",
-      "contentId": "aececb35c5a185b460e4b5d4a30fc80bde7d6c833d18a49b92e7a4b4b0fea09b",
-      "sha256": "dd866d70ee55dddae7eae187307adc87d941b922d4a1061ee468a0b096b4f60a",
-      "size": 13558,
-      "count": 20,
+      "file": "blobs/bucket-01-bdbe1915e91acaef.bin",
+      "contentId": "bdbe1915e91acaefaaa83e9c21e49d29bd8788d98285d5983f5838e1b4ecb658",
+      "sha256": "36be4a5ea7bf397f9661d07f5eb4a639a43532d8096252224b9dcd1f62b5e62d",
+      "size": 12942,
+      "count": 18,
       "imageHashes": [
         "25df0793140b521a9652dae38f68f597d63bd63a068f690ddceeade99e2a8c46",
         "3ec79915da7704f6e19e572d69a74bc34d11313237df10eb995c34d5092fdbc8",
@@ -43,25 +42,24 @@
     },
     "2": {
       "bucket": 2,
-      "file": "blobs/bucket-02-cd53a385b8ddaaa8.bin",
-      "contentId": "cd53a385b8ddaaa80807715d54f56022e2e4f3dee6e7bfecf9e7643ac0b2c88b",
-      "sha256": "d3d6fd60805082fee3870c07a5e51f623c0639b8e4c5839a77a995561b0800ab",
-      "size": 9332,
-      "count": 12,
+      "file": "blobs/bucket-02-58935b5005410b52.bin",
+      "contentId": "58935b5005410b5232256674671a6bc67bbdceb3bac69e6a3136b9350ce05849",
+      "sha256": "6c895d26d7a6bb237f8f37e220b4d62468c392123936cc20b391785f55d160c5",
+      "size": 8616,
+      "count": 11,
       "imageHashes": [
         "14168b4798359281a270693402f44de2aeb6fd8bd53305cec76a47d578eb89e1",
         "23286da4dddf62c14391049c40af1548c89035a1642b53b2c2429e1ec20866f8",
-        "6ace48b0c913433b4b34e51f9ad3f193c28e3e7189599d9011949886d6cb0cfb",
-        "b8ba625c1246660ea10414ca29a826dac721f9c8c637263f2393ff0449bfc740"
+        "6ace48b0c913433b4b34e51f9ad3f193c28e3e7189599d9011949886d6cb0cfb"
       ]
     },
     "3": {
       "bucket": 3,
-      "file": "blobs/bucket-03-daaec4eaac89d6c9.bin",
-      "contentId": "daaec4eaac89d6c9a8a89e237b2b62efa0c4e1bdf897d70858508cb23b3b0398",
-      "sha256": "564945e55ed66730918a610188613941e9448bf3eac80858dc492386bcd806ac",
-      "size": 12796,
-      "count": 24,
+      "file": "blobs/bucket-03-4b9e1d84ca4520b5.bin",
+      "contentId": "4b9e1d84ca4520b502406a2c367ed0341ad873dc17aa6450c16078eebd432145",
+      "sha256": "da7db5dd051e90fbb442d3b44e3e20e7e1ee2985ada513e78477d8bab66460e4",
+      "size": 12267,
+      "count": 23,
       "imageHashes": [
         "1971d3d9dfed44abf83ee8a7d2f35691dd0a19c71f713888dfbf59eb889f060d",
         "21c102057aba482cd5c58d2190a12d11a8a6f9dff7e003e5483891d6f89fb10e",
@@ -84,10 +82,10 @@
     },
     "5": {
       "bucket": 5,
-      "file": "blobs/bucket-05-ea1be5f2c9cdfd17.bin",
-      "contentId": "ea1be5f2c9cdfd17649664e1b15abffe6876c8cb48954be9c28650342d0cbeeb",
-      "sha256": "e6c0b230645daeb0e00772121339fd87c88fe8029b8ca1c48e4e680bacae2859",
-      "size": 16442,
+      "file": "blobs/bucket-05-762005e3800d9bcc.bin",
+      "contentId": "762005e3800d9bccb6a187bff6d8f5cc808979879303e04c244c1f633891e560",
+      "sha256": "49d2beb56504e8806c1963da744cd4d7ce91345c004ee160ef01188c08742f60",
+      "size": 16710,
       "count": 20,
       "imageHashes": [
         "0c05029e0285f4466c9dd3a3c1a723c2ca2fcfa1e71ee336ce2159d54881a824",
@@ -120,22 +118,22 @@
     },
     "7": {
       "bucket": 7,
-      "file": "blobs/bucket-07-2070837119349891.bin",
-      "contentId": "2070837119349891706f2bbc5e9d06341a313c4455c51ead275c6a973535e8d0",
-      "sha256": "3159faf5efe3d1fd7eb48d81c489ec0669fdccc268c44fbbfcf178fc2ef87ce6",
-      "size": 8114,
-      "count": 13,
+      "file": "blobs/bucket-07-19a056ec6094c0f6.bin",
+      "contentId": "19a056ec6094c0f69e3923356772fe4a382e77a60ff96ca63af7edcf77178f25",
+      "sha256": "a7b2b74b07d8de6334b205fdf2c2e3e026855812bef061f49f082a2e67b7c380",
+      "size": 8228,
+      "count": 12,
       "imageHashes": [
         "5e851ca8f799b9171c424ede23081c4bdc6e55871ac430dde097f433756f00fc"
       ]
     },
     "8": {
       "bucket": 8,
-      "file": "blobs/bucket-08-3635ee63e808e3cc.bin",
-      "contentId": "3635ee63e808e3cc78859dbb8abd5efd05d4dc9a00622b9b9903e035e32d963b",
-      "sha256": "6ea8bba1b065f3350b27e3c77a5ddca741a95e2943c166a7fbcbba8f2b172ac7",
-      "size": 12472,
-      "count": 15,
+      "file": "blobs/bucket-08-24616b887161373e.bin",
+      "contentId": "24616b887161373e699622b6839164985514f7614e9e7dd3dd011c41695383fa",
+      "sha256": "def5b54fc82f012f29b926f93f9e34221b08e13099788517a135cb8b3d2da228",
+      "size": 11908,
+      "count": 14,
       "imageHashes": [
         "28c083f8553f3a42a05c774300bb810dd1d08675a242b2a99818acb6ed360236",
         "3860602d915d0e7055aab10edb5122bada68c973b24cec64da0a35d69f40a63d",
@@ -169,10 +167,10 @@
     },
     "10": {
       "bucket": 10,
-      "file": "blobs/bucket-10-f3be75aa4dca9978.bin",
-      "contentId": "f3be75aa4dca997800f511324e6fa7e24bb8da2f36f04478dbb3df259157a206",
-      "sha256": "b9281cbd06cc4129bcf2a8f7948e34686495393ea0b2b260aa7e21a66a4253e1",
-      "size": 14755,
+      "file": "blobs/bucket-10-04ff77cb998a73ec.bin",
+      "contentId": "04ff77cb998a73ec3d862c2c2d44d7e1ad7a046b7bda2adb6068a7cb96cc422d",
+      "sha256": "e05838d74f88746de4cb5f51699e04a051d6a4c25b58497b1834c76ffa57597a",
+      "size": 14909,
       "count": 16,
       "imageHashes": [
         "a68400a83d99fe6859a089701f606270f11dcdbb53faaf8cc02ab0811c878577",
@@ -184,11 +182,11 @@
     },
     "11": {
       "bucket": 11,
-      "file": "blobs/bucket-11-c969a2a8c9bde124.bin",
-      "contentId": "c969a2a8c9bde124244345023d40e1f26701ada5f6c654a85d05def94c44d980",
-      "sha256": "b26257e3e04ea39114865444aa64dd2f015fe4f893f8f2768715bb8c830b81c2",
-      "size": 14799,
-      "count": 21,
+      "file": "blobs/bucket-11-e2abaf4156248e82.bin",
+      "contentId": "e2abaf4156248e82482fd9b04b25c4c3221d60b5b3bbd6a0b2d04c8dc108781d",
+      "sha256": "7adb2332ca53a27af18c22ad1f556914d2daa89c6ca126e4bbbde161fbc4b622",
+      "size": 14287,
+      "count": 20,
       "imageHashes": [
         "02924693a4e40d7907cebd0ea5ca00ae8afd2f032008cc24e31247b7ba47a96b",
         "5a4d22923d1077cf299103098930e4e48e503c015f7b16c130cdd5eca0b05084",
@@ -198,11 +196,11 @@
     },
     "12": {
       "bucket": 12,
-      "file": "blobs/bucket-12-8ba1c74312ca8585.bin",
-      "contentId": "8ba1c74312ca8585743d55a3a03e213c835cda7ade223b25ef788e1537f5c0a5",
-      "sha256": "2e6ccdd796beec6610c9007ab37f7da74ba66720da1c5fd10893fde33b24f8bb",
-      "size": 14886,
-      "count": 20,
+      "file": "blobs/bucket-12-bd84d986fb528a4c.bin",
+      "contentId": "bd84d986fb528a4c4002485d698f778c41e4ee77b5cba65ca3e50f70321d0ae7",
+      "sha256": "6ccfb5e6f5beab25b5d85f1815c6d51404c90e500d0c01e392523cb60bed6db8",
+      "size": 14259,
+      "count": 19,
       "imageHashes": [
         "475acc17421345ab8973a60d01f2c55d224c3bec72d00f29c9879cfcbf633514",
         "664c2c22a5a1328a1a48f3570d5b96911a20a1f217a9088388a8f24c2482514b",
@@ -240,10 +238,10 @@
     },
     "15": {
       "bucket": 15,
-      "file": "blobs/bucket-15-58f2707f99dc0ed3.bin",
-      "contentId": "58f2707f99dc0ed3ad42a54df390439bf1e20c97e2c4c4eec0c22567cd59a3ab",
-      "sha256": "1808ac4316fa6bbf9aa7c472a5d42f9a95a0332703b70a41a4728264c90c8fa6",
-      "size": 13844,
+      "file": "blobs/bucket-15-ae9972b99b2f9e32.bin",
+      "contentId": "ae9972b99b2f9e32742c028ba1144a8ce8e66252ad2df8b84009ee2723c44d3f",
+      "sha256": "edec4de4bb7d0b291b42ec13d6406cb16f55926df7609e111caa5c1902a8e82c",
+      "size": 13555,
       "count": 16,
       "imageHashes": [
         "65875c24d812755683a59b6854c54a698085b867da1b07b7f5fd9de287c5aa07",
@@ -252,10 +250,10 @@
     },
     "16": {
       "bucket": 16,
-      "file": "blobs/bucket-16-eb21f3fabc8b2993.bin",
-      "contentId": "eb21f3fabc8b299318c26fa978fa583aea75e72ce6e352c6aa7c5a575feae9be",
-      "sha256": "aa9fe5aced35e238d6d3958dcb0a3e138ad12a1f718029161a5cca6d016a0087",
-      "size": 12982,
+      "file": "blobs/bucket-16-e9f11688b98bb65b.bin",
+      "contentId": "e9f11688b98bb65bb49f518e969eb28fd32d40fcaf8c006e406e48f4e5a0b4e5",
+      "sha256": "1abd70a4179cf8749718f98b815cc494d9f57355cba18f75d57286e46e5b91e6",
+      "size": 12823,
       "count": 17,
       "imageHashes": [
         "06c84a75648bde45b591abbdde914c0c538b0ca732391e0a09b6ed737b22237e",
@@ -269,25 +267,24 @@
     },
     "17": {
       "bucket": 17,
-      "file": "blobs/bucket-17-34428e6272c32f35.bin",
-      "contentId": "34428e6272c32f351326803c24a151a56698c3dd79ae38e6615c44c909bff12a",
-      "sha256": "8aeb3e01c7a8a194005fbf4eb421d1566136b70defb4cba0a86729969a148500",
-      "size": 13022,
+      "file": "blobs/bucket-17-ee8c0c1fba7b6161.bin",
+      "contentId": "ee8c0c1fba7b61610c5acbdd3bedef17030039e531351f76ae37fd3a9ceac71e",
+      "sha256": "375a3c6c54bc2d7e178a21d90927dddef738c9a4a30252101f545f1288fdf9bc",
+      "size": 13040,
       "count": 15,
       "imageHashes": [
         "10eff060d8e63cc6c121fb156134029424ba97b58df4479789b379b0d0329349",
         "cdde158fee91b2664a6da7bb998543904b6146ebec1ce60b5b187edf42b6e658",
         "ce4cda8036f2d4b05db67d935e7141f85ee01c1ee7c744a4ceb1655505dca3a0",
-        "d629865650bd567dd409133a9beedbd372800c2445911b0388748411d8825aef",
         "e573cbd8fb4daae52789ebf8db9e313c724e3cc09ff283ee0fb8e7e78e752283"
       ]
     },
     "18": {
       "bucket": 18,
-      "file": "blobs/bucket-18-22d980e9556c2771.bin",
-      "contentId": "22d980e9556c27710a05d81e0e184383bad6f4ba70e0f7418efa807d0416ad6c",
-      "sha256": "b772c2cd5de6f9b7a15b079be20e296e157f6b5df7268c981d996f4401e3cb0b",
-      "size": 10850,
+      "file": "blobs/bucket-18-a3a6fcd85f5807a7.bin",
+      "contentId": "a3a6fcd85f5807a72e96847a17dd0074691b7d1b47536185a2ab01be7d246350",
+      "sha256": "19462b955e19147e1a0c5a95b4d92bb1f95c852ecf9b2a56731d80bb9bae3beb",
+      "size": 11282,
       "count": 16,
       "imageHashes": [
         "1386c5ac0a49f50cd2f0141af32dcf912343548e967554ed74c8107ad8e1e075",
@@ -315,10 +312,10 @@
     },
     "20": {
       "bucket": 20,
-      "file": "blobs/bucket-20-eda896548c8e9cb8.bin",
-      "contentId": "eda896548c8e9cb82f0b23b5759ff9ac9187ff9f34bae0c1284b05d29070d282",
-      "sha256": "fab5ef8b6e4cfea92827c1a404253ee3963656464487a7774bf93dc88cc3bbb7",
-      "size": 11616,
+      "file": "blobs/bucket-20-f7a90c30eb3a8594.bin",
+      "contentId": "f7a90c30eb3a85943322bc32f7d44ebc945b054e835823697af9cdb791a5613f",
+      "sha256": "054f7550a09802e62e58a53c543e582e7ffa3787f9fe4442377036a4639b4dde",
+      "size": 11700,
       "count": 16,
       "imageHashes": [
         "08fafdb6770f252eec8fb49d0c718c37d4a1654b4337b30b5696258a4ebe522a",
@@ -342,10 +339,10 @@
     },
     "22": {
       "bucket": 22,
-      "file": "blobs/bucket-22-d322838b5b274d27.bin",
-      "contentId": "d322838b5b274d27d2906b5b1eff94c50e8b24c16cb8f439cba12b4834d4bf17",
-      "sha256": "3d3166b83367f8ea4d08ed6e76cd8659ed91751fc5192348fdfab583f8d7f9f3",
-      "size": 14451,
+      "file": "blobs/bucket-22-96c4b729af6e5f3d.bin",
+      "contentId": "96c4b729af6e5f3dd132c4b98c01fbcd8dcc9bc0137cbd1487fd32ade2322d04",
+      "sha256": "8f236d4c72c01f07a9ef148b1bccb783615bb7733532cea99267dd8ecff0c98d",
+      "size": 14617,
       "count": 19,
       "imageHashes": [
         "ce4cda8036f2d4b05db67d935e7141f85ee01c1ee7c744a4ceb1655505dca3a0",
@@ -355,10 +352,10 @@
     },
     "23": {
       "bucket": 23,
-      "file": "blobs/bucket-23-d269250034358059.bin",
-      "contentId": "d26925003435805934d14449bd3572d726f0b16bc61179d855674ca8b2536364",
-      "sha256": "2e5759abdb7a822191b3559212b7e6193dbebff5d7c3f77590b9db48061226fc",
-      "size": 13385,
+      "file": "blobs/bucket-23-67346079e19b1494.bin",
+      "contentId": "67346079e19b14943251025870508ed4d24756b43e8c9a73bc9c7cae5b59e572",
+      "sha256": "d4e51303b9328ee7b0c3740f6ba338864ffa6c3f3974ca58e8bd251d6dc0492f",
+      "size": 13570,
       "count": 21,
       "imageHashes": [
         "06f54b4ec373379711a0745af5fd9ba8ea436836b933ab144049b5118b7c7d47",
@@ -371,27 +368,26 @@
     },
     "24": {
       "bucket": 24,
-      "file": "blobs/bucket-24-3b18b9a30c5c1160.bin",
-      "contentId": "3b18b9a30c5c11601f1fbaf874fc30b5203c9e795a51a526104e8265ef938c90",
-      "sha256": "bc329e1332b0b0728410e3f698974b8989fce3e73e2d69aa0321e95374b3d4a5",
-      "size": 10700,
-      "count": 13,
+      "file": "blobs/bucket-24-e61b08bfa59ee36e.bin",
+      "contentId": "e61b08bfa59ee36eca0b5682fa095204287f1e4bd63ce49f070ab28d5dc8379d",
+      "sha256": "45e81bff4619b8c13fc1bb2e71132bbbdf6054eac866000d398ee288c1138fbb",
+      "size": 10203,
+      "count": 12,
       "imageHashes": [
         "0b96202beb28c02229364c3aeb6c3f27957265c1271e6a16ae87cfba46ee47e5",
         "27cfe2d43cbbd0288f94a41202efe02003e61587c377896d6102b0f5b42a499c",
         "2ec4c70c2a95c22b99c1888319ad64664c2373dbd700fd1cf7992531a0d2a49d",
         "3746902d0459de6e7535f003162769e2997e1cb61794972f8579eb48c0c755c2",
-        "42fbaaab39d3ceaca8fbc2e5d02e243bbc0f81a12213be24c5520a75b1d00a12",
         "cab1987f617250264a17740ae16bed5a9b735cdab2bcf32b52a465fe26f0a370",
         "ddaf0572930c63adbbc92669701d19d3fab950f4557780a2d9a56ef9385dbe48"
       ]
     },
     "25": {
       "bucket": 25,
-      "file": "blobs/bucket-25-543edff9416e1265.bin",
-      "contentId": "543edff9416e12651e31e1ecbbe834849c148cbbe7348caa82a948fc232f0c7b",
-      "sha256": "d7f6f515c0f76c144c99ab11a43fa7e3a9549f6305a725b017a08211d4325130",
-      "size": 7625,
+      "file": "blobs/bucket-25-d21eb7df52ba73fe.bin",
+      "contentId": "d21eb7df52ba73febf3335556dc2d11d32fef5c40673c60b0fb7e81bcb4a92b1",
+      "sha256": "260fc3ffaffbe477d0e8f587c677b8a72cd23b3b2953b8878ba01299d375a70e",
+      "size": 7797,
       "count": 11,
       "imageHashes": [
         "317923eb1cc24c521a2f2ef96be45ba9bb21e3cea26aabfdb6c9a52122180ce2",
@@ -400,10 +396,10 @@
     },
     "26": {
       "bucket": 26,
-      "file": "blobs/bucket-26-d706d86834473dac.bin",
-      "contentId": "d706d86834473dacff920c9b9695f8718a9a902ef888b4b63bce3ed4cbb8bee9",
-      "sha256": "c8eaf18a1902d448ddc2e24abc275c6a681b8a3a14ec3be1322a73baa9c186d3",
-      "size": 9290,
+      "file": "blobs/bucket-26-498230f93ee35dc8.bin",
+      "contentId": "498230f93ee35dc84e790e04774b2c07e26a8cc7f1513e3670ebc20f23cb9df0",
+      "sha256": "11e9747cc23d8304f62134b83cff9bef026817e0669791fd9103685030a42ffc",
+      "size": 9324,
       "count": 15,
       "imageHashes": [
         "1e137e49097fe5c6df712e7dffcd843ea14cf41770d3101f61669741cb7e1ec2",
@@ -470,10 +466,10 @@
     },
     "31": {
       "bucket": 31,
-      "file": "blobs/bucket-31-e7d4b2825763df75.bin",
-      "contentId": "e7d4b2825763df75e163178fb04244f98350b6a6d791d876285bc9b7f0ebd66b",
-      "sha256": "ccfed8ca7dd48fd1bbbc27429e6fb23e513c4fd0e36df2ec95cacb57b207c4f7",
-      "size": 10307,
+      "file": "blobs/bucket-31-8ec6696fddbcc447.bin",
+      "contentId": "8ec6696fddbcc4478d6940dfd4f195bf85d6978d0498e0b791ffa4199a9a7bfe",
+      "sha256": "62403ca4226313cef812dbd928550afae9fa6a7e4a33f520a06a83f4a4cc028f",
+      "size": 10224,
       "count": 16,
       "imageHashes": [
         "4a3ff77d22ef077c5074e8938d194dd251d0fa6dca5ebdbaabcfc45a43714eb9",
@@ -482,10 +478,10 @@
     },
     "32": {
       "bucket": 32,
-      "file": "blobs/bucket-32-b21171f5cfeae875.bin",
-      "contentId": "b21171f5cfeae875468bf527dfc2b2535386735e6159230b170b012a7f20c231",
-      "sha256": "3ce1a1746a9aebc6b08f214837751899860b3600126d75cc6aab146f2b2d4076",
-      "size": 10430,
+      "file": "blobs/bucket-32-15af0cbf4ed860b8.bin",
+      "contentId": "15af0cbf4ed860b8f1aaf2c6f26f08f8b341780ece2119521a5de56b8271db87",
+      "sha256": "02822f0230301adb8f0a7b0938ce3539e5d9f76da8c27c238d269d2bdbb4b494",
+      "size": 10587,
       "count": 17,
       "imageHashes": [
         "2f29370e73084591c7731043e559d8a29ceb1aac0647707ea14037c006f0022b",
@@ -507,11 +503,11 @@
     },
     "34": {
       "bucket": 34,
-      "file": "blobs/bucket-34-3423d20cbb683c15.bin",
-      "contentId": "3423d20cbb683c15c1759cb0e707254b9dfcbb1737781a72c6811c993a634b45",
-      "sha256": "0addbadd6b9271ab0c085fa631b7d46ba3ddfad9395f2c166958e784cab7c02c",
-      "size": 9119,
-      "count": 14,
+      "file": "blobs/bucket-34-6fa64b941db79e0c.bin",
+      "contentId": "6fa64b941db79e0c06e652eb3da9bb3924be06edafdd7ee9ffa78c760371e0bd",
+      "sha256": "0d4793ae1b774fe925e8e27f79da6e088692f3c20645b5b5a8a0b86123939525",
+      "size": 8699,
+      "count": 13,
       "imageHashes": [
         "9603a3021d82cfa082ae755678337028e37f5a34a68a860523cb65d5a832e3d9"
       ]
@@ -533,14 +529,13 @@
     },
     "36": {
       "bucket": 36,
-      "file": "blobs/bucket-36-3cd1aa9ea527eff1.bin",
-      "contentId": "3cd1aa9ea527eff17c19ad5936f77eb7cdc98be9bf332339aa606799982622b7",
-      "sha256": "54892100dafb7864befe025efedb0c9e4bf81560362251e83a8afcc07b29eeff",
-      "size": 14861,
-      "count": 21,
+      "file": "blobs/bucket-36-71993829f8d47f44.bin",
+      "contentId": "71993829f8d47f449e6c9c56ae218e0bc8744bcebc34aba53b0d193f7e23b564",
+      "sha256": "7b7febff00891d6b8be636949c14bc42aa4ec44a0fc34be699ceb16f53281655",
+      "size": 14137,
+      "count": 20,
       "imageHashes": [
         "14168b4798359281a270693402f44de2aeb6fd8bd53305cec76a47d578eb89e1",
-        "204d10271cc97ad8f0863f0ec99a1035a2d95bc7e0ac4ecf3e8c0efe3e36dca5",
         "5a4d22923d1077cf299103098930e4e48e503c015f7b16c130cdd5eca0b05084",
         "6ace48b0c913433b4b34e51f9ad3f193c28e3e7189599d9011949886d6cb0cfb",
         "a0a0deea36bcd5440a424a4266b73df0c837c1070aa6764a39ad2adfb96699f7",
@@ -560,10 +555,10 @@
     },
     "38": {
       "bucket": 38,
-      "file": "blobs/bucket-38-518ffec51e378dde.bin",
-      "contentId": "518ffec51e378dde0830dff5b0e944ab66182984fe38715e4a1415b0551be590",
-      "sha256": "149ddc6298235721908dc96f00b845ef6e5d41adbe63ce4c2aa739ecf5a05b05",
-      "size": 8993,
+      "file": "blobs/bucket-38-2c851c1a81557897.bin",
+      "contentId": "2c851c1a8155789732827779c2d9e65628bd5c6781d5c4fdf3cb2628dfd84f4f",
+      "sha256": "e37753a25ab48cc3e34ee572398148298ee567f731a98738a6030329b7bf8f38",
+      "size": 9023,
       "count": 12,
       "imageHashes": [
         "0a6c3754b75394106cf1ef1e34c9cd316213b58e2591ada3fd215b556400a29e",
@@ -673,10 +668,10 @@
     },
     "46": {
       "bucket": 46,
-      "file": "blobs/bucket-46-d73ded9a024e1d4e.bin",
-      "contentId": "d73ded9a024e1d4e80355ce27ecfdfe73b3b1925d0086722cf58e00e286ef5d9",
-      "sha256": "402cb2bf8dfe2314303e71f9484776200f0531446c7912c9994572234302b30d",
-      "size": 11427,
+      "file": "blobs/bucket-46-2a46c121e297a8ce.bin",
+      "contentId": "2a46c121e297a8cea57fcd474b2fcbc4002112a19cf5ed816e08740b466ef888",
+      "sha256": "30af0cf73b5cb3f87dd388a0ccc682d3f19612b5af2b7870d9073a222e9b2831",
+      "size": 11626,
       "count": 16,
       "imageHashes": [
         "353095ba476c34bcf97e2e005b70d09d72ee8b46c5e4c2c0d98b1b05dbe0f856",
@@ -685,10 +680,10 @@
     },
     "47": {
       "bucket": 47,
-      "file": "blobs/bucket-47-ac7013d26652955e.bin",
-      "contentId": "ac7013d26652955e817da0346b809344a5235d46965617106a7906012e5c8104",
-      "sha256": "d4525ffabc2f20086ccd83f1c566c8b145674800171bad242422ec85499a15f2",
-      "size": 9070,
+      "file": "blobs/bucket-47-2586c39ee6d89081.bin",
+      "contentId": "2586c39ee6d89081a44f031663c20a862391d336ff38489024b6cad01ae40200",
+      "sha256": "e52b6c0398c18517bd1879dd03f6813107885b48f6892253c1dd03260784005b",
+      "size": 9106,
       "count": 12,
       "imageHashes": [
         "28c083f8553f3a42a05c774300bb810dd1d08675a242b2a99818acb6ed360236",
@@ -704,19 +699,19 @@
     },
     "48": {
       "bucket": 48,
-      "file": "blobs/bucket-48-195a066f2065e1a2.bin",
-      "contentId": "195a066f2065e1a22ab759aabccb5971c2e4ac5ad08e32bc2136c0a6b73a1ae1",
-      "sha256": "0ca846f932b2727466ba0d7986a99df4912b3d16fb8a6a0161357fbd7d45e328",
-      "size": 6089,
-      "count": 9,
+      "file": "blobs/bucket-48-3f583a60a421106f.bin",
+      "contentId": "3f583a60a421106f91d624f1602e66fe4ec932ce444ee2287e28602c9c307b5a",
+      "sha256": "6984458d60218f5fcc80fd7a480c0551f39ef71361b35d5f4a5f71d1102338bf",
+      "size": 5553,
+      "count": 8,
       "imageHashes": []
     },
     "49": {
       "bucket": 49,
-      "file": "blobs/bucket-49-ca4fbe65dc6fd305.bin",
-      "contentId": "ca4fbe65dc6fd30514e875df7b75666e15f6eb491a984d28f1ecf471ea41ed2c",
-      "sha256": "88818f48f81ff3047f9b03c6c209899c528b90a3a0cb5c116796cf02e43a5994",
-      "size": 14808,
+      "file": "blobs/bucket-49-fd96f2d241d98645.bin",
+      "contentId": "fd96f2d241d986456ed0a182905898fb9525d65eef26a919b6285c2d4f1c4534",
+      "sha256": "8cb46ceefe9c16d7f407ae6f238b08f4714daae3ec14af32ca240fcc1e3496ba",
+      "size": 14760,
       "count": 20,
       "imageHashes": [
         "245b8708eb821eceb57ee0bfc9de3a1f572251d0a87ade6ab921f8b5d3589399",
@@ -732,10 +727,10 @@
     },
     "50": {
       "bucket": 50,
-      "file": "blobs/bucket-50-d884bbbe008985d0.bin",
-      "contentId": "d884bbbe008985d062ba3b6133e4a63ffc5707a6058cfcf3706e958fd787bb3e",
-      "sha256": "c3f783e14046cc25f3ad25dedda2d699ca084bcf0533baef71eac900d25bea62",
-      "size": 10832,
+      "file": "blobs/bucket-50-cf66673213c2a857.bin",
+      "contentId": "cf66673213c2a857222fff8b880fa002d3ef2a85b59dabed69a7d50700c2f351",
+      "sha256": "51833800299c89df492bcf0211696ec2e9b9ab68263e80c6fb6e760c325d1ad2",
+      "size": 10925,
       "count": 16,
       "imageHashes": [
         "345bca201f6fb0eace2239081730470ad1e73518fadba3fdf6d9cbc4083b5133",
@@ -744,10 +739,10 @@
     },
     "51": {
       "bucket": 51,
-      "file": "blobs/bucket-51-2cda1ef0b6e1b273.bin",
-      "contentId": "2cda1ef0b6e1b273eb97167ddec8865baab842e61e138a6d4cc13de4af661392",
-      "sha256": "af33848d1fbc532ff199ac7ed05674b752141ee37d0c4e5f5a928bfb80c33807",
-      "size": 8479,
+      "file": "blobs/bucket-51-69b4db30c81ed2af.bin",
+      "contentId": "69b4db30c81ed2afea58d68183447d4cf6a171fe3674884b5849ad617b74534c",
+      "sha256": "749d17ead20e649530f9db2337c30e8ebae8a9b1e5006f9a6a1e3fc7e0eea687",
+      "size": 8750,
       "count": 13,
       "imageHashes": [
         "a6df562ef171800cd8255c404e47c15c7ff9f87f2a2cb6f995babf5bb1c50be0",
@@ -757,10 +752,10 @@
     },
     "52": {
       "bucket": 52,
-      "file": "blobs/bucket-52-6a3015d203e0ab31.bin",
-      "contentId": "6a3015d203e0ab315470491bae9e9e794f55b284aba89b006ea02290be5560dc",
-      "sha256": "9320afb842da55bf6a7c9dc9d396b223104739ec5ee1177c700aec82351aba04",
-      "size": 11861,
+      "file": "blobs/bucket-52-93a4bd44ad962d90.bin",
+      "contentId": "93a4bd44ad962d9038d444d25771bf702a9ce0c13f4650b4c6808fba62df2ffa",
+      "sha256": "be8ecbf79a5c84b21a90955714cf88dab776ee95b8767491e21b8b8128728d52",
+      "size": 12236,
       "count": 16,
       "imageHashes": [
         "2f29370e73084591c7731043e559d8a29ceb1aac0647707ea14037c006f0022b",
@@ -770,17 +765,16 @@
     },
     "53": {
       "bucket": 53,
-      "file": "blobs/bucket-53-e1fea98021b5d793.bin",
-      "contentId": "e1fea98021b5d793ec7c98cc6fca97234a809db1039f05ff6a76cc00fd53dd4f",
-      "sha256": "a109ee6de61606a488160f66d1f7496e4d2daf48e3f3ce81c74d84142b2d63d0",
-      "size": 12714,
+      "file": "blobs/bucket-53-c7fcc60d3fa9acbf.bin",
+      "contentId": "c7fcc60d3fa9acbf40762f90fd49f8d963026eb4fe9da1136eb588bc2fbaafc1",
+      "sha256": "2146e7811eb21c1921caa8b8c5707cbe2e145b4cc72c527b40f9dd7862620a55",
+      "size": 12774,
       "count": 19,
       "imageHashes": [
         "393510b6e3437e090f63cd7c2392a2b5a478c83e0c072bc4ea6356341ea1cf8a",
         "7e280964f278833763f7a6ee1c8ac501b4d291fa4a65c24d681b150cf7e4ac77",
         "9f55edb53487705d8a58ccf98c60384ed583114727bf874c068852f194d68026",
         "ddaf0572930c63adbbc92669701d19d3fab950f4557780a2d9a56ef9385dbe48",
-        "e340ca8fb3c6999b9fdcaac9d031e0d961efc8c10f7aeed79f16b940c5878b3d",
         "e3cdff1a43be6aa53ea13adf416115a4764e1832f9340c9ecfbfd5793b9f451b",
         "f7eba0ea23c704654c03afc65ff113f4ef479eb2d63dbdf343e0f05c552e6419"
       ]
@@ -800,11 +794,11 @@
     },
     "55": {
       "bucket": 55,
-      "file": "blobs/bucket-55-efa11fe4a4fd391f.bin",
-      "contentId": "efa11fe4a4fd391f45b36c2e06e72eee199b340c16668fb2cfbe00f96bf0ef8d",
-      "sha256": "8d01d8584eec79ba15aeb307e0dec93fbc684b71c7d4b64b45f6a44bc010c146",
-      "size": 11453,
-      "count": 13,
+      "file": "blobs/bucket-55-9a73a6aef5712f51.bin",
+      "contentId": "9a73a6aef5712f510657523f58ea43098bb7feb60f1be237b65dd90bf2cbdc7f",
+      "sha256": "900672f8fba9cf29f7edc35e3a0e9e044de5a9f04007d3327a672b59350ff247",
+      "size": 11042,
+      "count": 12,
       "imageHashes": [
         "2ef12d59f3260d14ea924a47d34742ff77c3698e85946a430c8b585ffe5915ee",
         "9bdf5915fd4fa101eef3562fa5c443bed72a87b49e674fed8376b3c779a301a8",
@@ -845,11 +839,11 @@
     },
     "58": {
       "bucket": 58,
-      "file": "blobs/bucket-58-ac16da7de1d7c9e4.bin",
-      "contentId": "ac16da7de1d7c9e4bd3a88ba74b1e6fa5adcf5a592bd8a8e0d0f6abb48a54399",
-      "sha256": "2fc13b23eafce9406f04cb848bb83181a46df5dfc642102919d25afcd57571e4",
-      "size": 13388,
-      "count": 19,
+      "file": "blobs/bucket-58-de06f5f54d459107.bin",
+      "contentId": "de06f5f54d4591070928f591cb845de6511584e17fdc17795a93e09f647d6aa9",
+      "sha256": "eeb31db3b2d3c9f4d0ed9bb7c30813130aa202c71754407fbe554072ead65426",
+      "size": 13218,
+      "count": 18,
       "imageHashes": [
         "3860602d915d0e7055aab10edb5122bada68c973b24cec64da0a35d69f40a63d",
         "39bffe73110af31139608c131b99a93f2445978e45ee061beda945880a1563f5",
@@ -874,17 +868,16 @@
     },
     "60": {
       "bucket": 60,
-      "file": "blobs/bucket-60-5fcffaa29fa836d8.bin",
-      "contentId": "5fcffaa29fa836d8da4f05e08b2fd6771b0563a8fdc5dbb3e6ec24b614c75b1b",
-      "sha256": "56a9a9ea419e030ed4f375acec449e08395fe52672fc87f289b014896fe6ffd6",
-      "size": 13522,
-      "count": 17,
+      "file": "blobs/bucket-60-5414d1ad953c8764.bin",
+      "contentId": "5414d1ad953c8764a6f8c08568a727d2b9387a9a882daa573c28953ac89e69b2",
+      "sha256": "12cc778545f77b546862a95d6af8f178cd7b8f3d652dd6effc168cf15b5f6e42",
+      "size": 13000,
+      "count": 16,
       "imageHashes": [
         "14168b4798359281a270693402f44de2aeb6fd8bd53305cec76a47d578eb89e1",
         "39bffe73110af31139608c131b99a93f2445978e45ee061beda945880a1563f5",
         "6ace48b0c913433b4b34e51f9ad3f193c28e3e7189599d9011949886d6cb0cfb",
-        "c3db40caa2409a0747ac8afd471b42caa941603199ce0938591f6633e03ad471",
-        "cede7b7f0251fe74284ddb28f892eabe8d706f1d7187f771b4c3e3a60dd47dd2"
+        "c3db40caa2409a0747ac8afd471b42caa941603199ce0938591f6633e03ad471"
       ]
     },
     "61": {
@@ -940,14 +933,6 @@
       "sha256": "92535f36e96043218ed5c62550a887f5303bce36339077741588788837665165",
       "size": 13584,
       "plainSize": 13552,
-      "mimeType": "image/png"
-    },
-    "01c056e474aacf6f2d11d306c48f8c542e55c93b988db09e427550b75bd1835c": {
-      "hash": "01c056e474aacf6f2d11d306c48f8c542e55c93b988db09e427550b75bd1835c",
-      "file": "blobs/img-01c056e474aacf6f.bin",
-      "sha256": "1c4ec2c000976610c553851027662dbf3bb87e8e2c4ac836122074640d0ee4c7",
-      "size": 11741,
-      "plainSize": 11709,
       "mimeType": "image/png"
     },
     "02924693a4e40d7907cebd0ea5ca00ae8afd2f032008cc24e31247b7ba47a96b": {
@@ -1100,14 +1085,6 @@
       "sha256": "85002970158f4221f7648fd44f1a97fad6cbc31123b8589a14356be3ceecb96d",
       "size": 7159,
       "plainSize": 7127,
-      "mimeType": "image/png"
-    },
-    "204d10271cc97ad8f0863f0ec99a1035a2d95bc7e0ac4ecf3e8c0efe3e36dca5": {
-      "hash": "204d10271cc97ad8f0863f0ec99a1035a2d95bc7e0ac4ecf3e8c0efe3e36dca5",
-      "file": "blobs/img-204d10271cc97ad8.bin",
-      "sha256": "f896e61897987bb565e6d0b908d229770c34e55d3601054f944c9b1a8d391bac",
-      "size": 14852,
-      "plainSize": 14820,
       "mimeType": "image/png"
     },
     "21c102057aba482cd5c58d2190a12d11a8a6f9dff7e003e5483891d6f89fb10e": {
@@ -1356,14 +1333,6 @@
       "sha256": "efb661577ffde66468c8734de1c4f2ec5888cd854784bf899cb5e6d6ed23632b",
       "size": 7767,
       "plainSize": 7735,
-      "mimeType": "image/png"
-    },
-    "42fbaaab39d3ceaca8fbc2e5d02e243bbc0f81a12213be24c5520a75b1d00a12": {
-      "hash": "42fbaaab39d3ceaca8fbc2e5d02e243bbc0f81a12213be24c5520a75b1d00a12",
-      "file": "blobs/img-42fbaaab39d3ceac.bin",
-      "sha256": "cecd020304660dc4cd068499bf92cdbfc493cbaa2f4aaf0a364a383fe7713949",
-      "size": 8670,
-      "plainSize": 8638,
       "mimeType": "image/png"
     },
     "42feea7a09de24cbefb1c7b6678927b3b7d0007f91179d2009dda339caee38e8": {
@@ -2046,14 +2015,6 @@
       "plainSize": 14282,
       "mimeType": "image/webp"
     },
-    "b8ba625c1246660ea10414ca29a826dac721f9c8c637263f2393ff0449bfc740": {
-      "hash": "b8ba625c1246660ea10414ca29a826dac721f9c8c637263f2393ff0449bfc740",
-      "file": "blobs/img-b8ba625c1246660e.bin",
-      "sha256": "7a92227d48415ec42e7c944e9efeea5168cf7f3643e95807676aafb15c97efd4",
-      "size": 7920,
-      "plainSize": 7888,
-      "mimeType": "image/png"
-    },
     "b9d26a6aa56b12824b47002068d9ccc8ad258b447b31b30d363f649e384397ad": {
       "hash": "b9d26a6aa56b12824b47002068d9ccc8ad258b447b31b30d363f649e384397ad",
       "file": "blobs/img-b9d26a6aa56b1282.bin",
@@ -2190,14 +2151,6 @@
       "plainSize": 13134,
       "mimeType": "image/png"
     },
-    "cede7b7f0251fe74284ddb28f892eabe8d706f1d7187f771b4c3e3a60dd47dd2": {
-      "hash": "cede7b7f0251fe74284ddb28f892eabe8d706f1d7187f771b4c3e3a60dd47dd2",
-      "file": "blobs/img-cede7b7f0251fe74.bin",
-      "sha256": "2854779fdcfe983081f1753b5556ed464b0272d7f5085a082b46a85dbf280136",
-      "size": 8627,
-      "plainSize": 8595,
-      "mimeType": "image/png"
-    },
     "d0b9a32f6ef496e8b5ddc5670035e579cd0d706bbeeeecd0db9a05ae68b635b8": {
       "hash": "d0b9a32f6ef496e8b5ddc5670035e579cd0d706bbeeeecd0db9a05ae68b635b8",
       "file": "blobs/img-d0b9a32f6ef496e8.bin",
@@ -2220,14 +2173,6 @@
       "sha256": "7dd52179f816974641b7d19bdd9ad697ba22f0d9b6f865296e1c55b011e21ebb",
       "size": 15509,
       "plainSize": 15477,
-      "mimeType": "image/png"
-    },
-    "d629865650bd567dd409133a9beedbd372800c2445911b0388748411d8825aef": {
-      "hash": "d629865650bd567dd409133a9beedbd372800c2445911b0388748411d8825aef",
-      "file": "blobs/img-d629865650bd567d.bin",
-      "sha256": "b40f5edd24ded1cbc0febd6cb7cbf59818094ae7d997ac27b5e3b589bb16ebeb",
-      "size": 7063,
-      "plainSize": 7031,
       "mimeType": "image/png"
     },
     "d892de21b9604fbad4d0e342fe28e20d4abf42d383bfc00323c534387a2f1977": {
@@ -2333,14 +2278,6 @@
       "size": 7644,
       "plainSize": 7612,
       "mimeType": "image/webp"
-    },
-    "e340ca8fb3c6999b9fdcaac9d031e0d961efc8c10f7aeed79f16b940c5878b3d": {
-      "hash": "e340ca8fb3c6999b9fdcaac9d031e0d961efc8c10f7aeed79f16b940c5878b3d",
-      "file": "blobs/img-e340ca8fb3c6999b.bin",
-      "sha256": "e12e4d8752880f9529fd76525c537015de9797c2af2375dc3ad73b3343a574e3",
-      "size": 9478,
-      "plainSize": 9446,
-      "mimeType": "image/png"
     },
     "e3ab19aa3db2ef381f5d8221b70c1bb32fe1b2c8c997c44990b7fa5afcb1edd4": {
       "hash": "e3ab19aa3db2ef381f5d8221b70c1bb32fe1b2c8c997c44990b7fa5afcb1edd4",
@@ -2489,16 +2426,16 @@
   },
   "files": {
     "books": {
-      "file": "blobs/meta-books-a25aa9e0d430cf9a.bin",
-      "contentId": "a25aa9e0d430cf9a4cbae0cb3d8057b3562f5118a7e357465fbd9faf39674df9",
-      "sha256": "f21a04610cd0eb08ca03af7b3aea16781a5a73bb064c7c420452d8063c92371e",
-      "size": 8688
+      "file": "blobs/meta-books-2c366afb3f3c48b9.bin",
+      "contentId": "2c366afb3f3c48b9f1b52e83508d34fb9dd1cb0c806c61f20a4a4d0f7a6478b9",
+      "sha256": "0ab642f45a8a04ed1ac9d013822ecaa1920ada734bfdc8968544af706c98c76f",
+      "size": 8439
     },
     "questionSets": {
-      "file": "blobs/meta-questionSets-00235d13867a5de9.bin",
-      "contentId": "00235d13867a5de91a19aefbcb05c74f6af9c114ccce3122afb1bbfa9bb99755",
-      "sha256": "f24b71c451d6e2812d7c1052cda5b14560f71aa661b76ce4648aab1b7d4dd90c",
-      "size": 8020
+      "file": "blobs/meta-questionSets-8f1fa6883ecad196.bin",
+      "contentId": "8f1fa6883ecad196323c064baa1d9342eb82f2cb719f2e8884ca11afae79dbd4",
+      "sha256": "7c86562ff30bfaf018ada36b4b35b4e4fdd87bf33792d51dea22fea528171e66",
+      "size": 7961
     },
     "branding": {
       "file": "blobs/meta-branding-a58caa3073a2e63f.bin",

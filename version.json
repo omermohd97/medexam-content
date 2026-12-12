@@ -1,10 +1,10 @@
 {
-  "version": "v-20261211120926-b1524d",
-  "builtAt": "2026-12-11T12:09:26.433Z",
-  "manifestSha256": "b960f08da3f8e39538efc1b89f4fcf924b2bf9e659e5e377aab067e9a9250e92",
+  "version": "v-20261212123409-7bcd0f",
+  "builtAt": "2026-12-12T12:34:09.465Z",
+  "manifestSha256": "1e390bf0cb098c2c5080c982087c70acd0e5b665022aa4c5834d2ad6196137f0",
   "accessSha256": "ed64a87f80f21c0ea13991ac2103fa87e95c2c6579d51896e5766e6a26a57bdf",
   "keyId": "adb82a371e2c4bf0",
-  "totalQuestions": 982,
+  "totalQuestions": 966,
   "minAppVersion": "1.0.0",
   "contacts": {
     "name": {
