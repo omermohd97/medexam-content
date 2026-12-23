@@ -1,7 +1,7 @@
 {
   "format": "medexam-public-config-v1",
-  "version": "v-20261218010418-6508fa",
-  "updatedAt": "2026-12-18T01:04:18.387Z",
+  "version": "v-20261223093815-d262b2",
+  "updatedAt": "2026-12-23T09:38:15.167Z",
   "appTitle": "MedExam Pro",
   "contacts": {
     "name": {
@@ -49,5 +49,7 @@
     "hooking": "block",
     "debugger": "block"
   },
-  "handwritingToTextEnabled": false
+  "handwritingToTextEnabled": false,
+  "showQuestionSourceToStudents": false,
+  "showKeySummaryToStudents": false
 }
